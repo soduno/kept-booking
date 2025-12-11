@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit(./**)",
+      "Write(./**)",
+      "mcp__claude-artifacts__list_files",
+      "mcp__claude-artifacts__read_file",
+      "mcp__claude-artifacts__read_artifact",
+      "Bash",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(Get-Service *)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "PowerShell(Test-NetConnection *)",
+      "PowerShell(netsh interface portproxy show *)",
+      "PowerShell(pnpm *)"
+    ],
+    "deny": ["Bash(git push *)", "Bash(rm -rf *)", "PowerShell(Remove-Item *)"]
+  }
+}
